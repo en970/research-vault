@@ -148,6 +148,20 @@
       ]
     },
     {
+      "name": "FameMetric paired Instagram and X follower ranks",
+      "url": "https://famemetric.com/en/research/social-profile-coverage/ig-x",
+      "category": "data",
+      "subcategory": "social media audience measurement",
+      "summary": "Dated follower counts and competition ranks for 3,036 profiles matched across Instagram and X in FameMetric's November 2026 sample. Rows include observation dates, rounding flags, and links to both source accounts.",
+      "access": "Download https://famemetric.com/data/paired-social-profile-ranks/ig-x.csv directly. No login required.",
+      "free": "free",
+      "registration": "none",
+      "beginner": 4,
+      "notes": "The selected sample is incomplete. Observation dates differ, and some public counts are rounded. Follower counts measure neither distinct people nor engagement. Check the publisher's terms before reusing or redistributing the data.",
+      "canonical": true,
+      "also_in": []
+    },
+    {
       "name": "GDELT Project",
       "url": "https://www.gdeltproject.org/",
       "category": "data",
