@@ -1,10 +1,10 @@
 # Social sciences
 
-Part of [research-vault](../README.md). 87 entries, verified 2026-08-28. Free status and limits change; check the source before you build on it.
+Part of [research-vault](../README.md). 88 entries, verified 2026-08-28. Free status and limits change; check the source before you build on it.
 
 Beginner ratings run 1–5: 5 means a newcomer gets something useful out of it in ten minutes, 1 means a specialist toolchain and patience.
 
-**Contents:** [Data](#data) (37) · [Software](#software) (16) · [Literature](#literature) (12) · [Compute](#compute) (3) · [Publishing](#publishing) (5) · [Funding](#funding) (4) · [Learning](#learning) (7) · [Community](#community) (3)
+**Contents:** [Data](#data) (38) · [Software](#software) (16) · [Literature](#literature) (12) · [Compute](#compute) (3) · [Publishing](#publishing) (5) · [Funding](#funding) (4) · [Learning](#learning) (7) · [Community](#community) (3)
 
 ## Data
 
@@ -109,6 +109,16 @@ The EU's statistical office publishes thousands of harmonised tables on populati
 **Caveats.** Aggregate tables are fully open. Microdata are not: EU-SILC, LFS and similar research microdata require a formal application from a recognised research entity to Eurostat, which is a real institutional gate for unaffiliated researchers. Dataset codes are cryptic - use the 'Stats finder A-Z' or the eurostat package's search_eurostat() rather than browsing.
 
 *Also listed under: econ-finance.*
+
+### [FameMetric paired Instagram and X follower ranks](https://famemetric.com/en/research/social-profile-coverage/ig-x)
+
+`Free` · beginner 4/5 · social media audience measurement
+
+Dated follower counts and competition ranks for 3,036 profiles matched across Instagram and X in FameMetric's November 2026 sample. Rows include observation dates, rounding flags, and links to both source accounts.
+
+**Access.** Download https://famemetric.com/data/paired-social-profile-ranks/ig-x.csv directly. No login required.
+
+**Caveats.** The selected sample is incomplete. Observation dates differ, and some public counts are rounded. Follower counts measure neither distinct people nor engagement. Check the publisher's terms before reusing or redistributing the data.
 
 ### [GDELT Project](https://www.gdeltproject.org/)
 
