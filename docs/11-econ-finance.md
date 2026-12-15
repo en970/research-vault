@@ -1,10 +1,10 @@
 # Economics & finance
 
-Part of [research-vault](../README.md). 82 entries, verified 2026-08-28. Free status and limits change; check the source before you build on it.
+Part of [research-vault](../README.md). 83 entries, verified 2026-08-28. Free status and limits change; check the source before you build on it.
 
 Beginner ratings run 1–5: 5 means a newcomer gets something useful out of it in ten minutes, 1 means a specialist toolchain and patience.
 
-**Contents:** [Data](#data) (40) · [Software](#software) (14) · [Literature](#literature) (8) · [Compute](#compute) (1) · [Publishing](#publishing) (4) · [Funding](#funding) (5) · [Learning](#learning) (7) · [Community](#community) (3)
+**Contents:** [Data](#data) (41) · [Software](#software) (14) · [Literature](#literature) (8) · [Compute](#compute) (1) · [Publishing](#publishing) (4) · [Funding](#funding) (5) · [Learning](#learning) (7) · [Community](#community) (3)
 
 ## Data
 
@@ -219,6 +219,16 @@ Per-capita GDP and population estimates for 169 countries running up to 2022, wi
 **Access.** Direct download of Excel and Stata files via the Groningen Dataverse. Load with `haven::read_dta()` in R or `pandas.read_stata()` in Python.
 
 **Caveats.** CC BY 4.0, but the maintainers ask that you cite the original country studies when plotting data or analysing subsets of fewer than twelve countries. Pre-1900 figures are reconstructions with wide and largely unquantified uncertainty — treat them as ordinal evidence, not measurement.
+
+### [NexuAlpha Exchange Fee Index](https://nexualpha.com/data/exchange-fee-index)
+
+`Free` · beginner 5/5 · transaction costs and missing data
+
+The October 2026 edition covers base-tier maker and taker fees for 12 crypto trading venues. Students can use market status fields to distinguish unavailable products from unverified rates and reproduce the spot and perpetual fee medians.
+
+**Access.** Download the CSV or JSON from the index without an account. Filter spot_status to checked and take the median of spot_taker_pct. The nine observations give 0.10%. The export is CC BY 4.0.
+
+**Caveats.** This entry was checked separately on 15 December 2026. The edition label predates some source checks, which ran through 7 November. Only 11 venues have verified perpetual taker rates. Leave blank rates out of calculations. Fees vary by product, account tier and region. The publisher has commercial relationships with exchanges.
 
 ### [O*NET Resource Center](https://www.onetcenter.org/database.html)
 

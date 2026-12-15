@@ -302,6 +302,20 @@
       "also_in": []
     },
     {
+      "name": "NexuAlpha Exchange Fee Index",
+      "url": "https://nexualpha.com/data/exchange-fee-index",
+      "category": "data",
+      "subcategory": "transaction costs and missing data",
+      "summary": "The October 2026 edition covers base-tier maker and taker fees for 12 crypto trading venues. Students can use market status fields to distinguish unavailable products from unverified rates and reproduce the spot and perpetual fee medians.",
+      "access": "Download the CSV or JSON from the index without an account. Filter spot_status to checked and take the median of spot_taker_pct. The nine observations give 0.10%. The export is CC BY 4.0.",
+      "free": "free",
+      "registration": "none",
+      "beginner": 5,
+      "notes": "This entry was checked separately on 15 December 2026. The edition label predates some source checks, which ran through 7 November. Only 11 venues have verified perpetual taker rates. Leave blank rates out of calculations. Fees vary by product, account tier and region. The publisher has commercial relationships with exchanges.",
+      "canonical": true,
+      "also_in": []
+    },
+    {
       "name": "O*NET Resource Center",
       "url": "https://www.onetcenter.org/database.html",
       "category": "data",
